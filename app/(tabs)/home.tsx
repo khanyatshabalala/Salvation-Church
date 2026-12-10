@@ -1,5 +1,5 @@
 import { Bell, BookOpen, CalendarDays, ChevronRight } from "lucide-react-native";
-import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
+import { ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 import { colors } from "@/shared/theme/colors";
@@ -13,10 +13,10 @@ export default function HomeScreen() {
             <Text style={styles.eyebrow}>SALVATION CHURCH OF THE REVIVAL OF FAITH</Text>
             <Text style={styles.heading}>Welcome</Text>
           </View>
-          <Pressable accessibilityRole="button" accessibilityLabel="Notifications" style={styles.iconButton}>
+          <View accessibilityLabel="Notifications" style={styles.iconButton}>
             <Bell color={colors.text} size={22} />
             <View style={styles.notificationDot} />
-          </Pressable>
+          </View>
         </View>
 
         <View style={styles.wordCard}>
