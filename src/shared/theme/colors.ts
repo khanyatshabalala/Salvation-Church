@@ -24,5 +24,5 @@ export const darkColors = {
   notification: "#F06B70",
 } as const;
 
-export type ThemeColors = typeof lightColors;
+export type ThemeColors = { [Token in keyof typeof lightColors]: string };
 export type ThemeMode = "light" | "dark";
