@@ -58,6 +58,10 @@ The client uses Expo SecureStore for persisted auth sessions. The Supabase clien
 
 RLS policies and database migrations must be in place before any member data is exposed. The publishable/anon key is not a substitute for RLS.
 
+## Appearance preference
+
+The app defaults to the church's light brand palette. Members can enable dark mode in **More → Appearance**. The preference is stored locally with Expo SecureStore and does not affect another member's appearance setting.
+
 ## Current scaffold boundaries
 
-The six tab routes and Home screen are presentation scaffolding only. They do not yet contain live data, working notifications, authentication, or messaging. Do not treat placeholder UI as completed functionality.
+The six tab routes and Home screen are presentation scaffolding only. They do not yet contain live data, working notifications, authentication, or messaging. The appearance setting is functional, but other settings are not implemented. Do not treat placeholder UI as completed functionality.
