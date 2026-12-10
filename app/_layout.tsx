@@ -1,12 +1,14 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
 
-import { colors } from "@/shared/theme/colors";
+import { ThemeProvider, useAppTheme } from "@/shared/theme/ThemeProvider";
 
-export default function RootLayout() {
+function AppNavigator() {
+  const { colors, themeMode } = useAppTheme();
+
   return (
     <>
-      <StatusBar style="dark" />
+      <StatusBar style={themeMode === "dark" ? "light" : "dark"} />
       <Stack
         screenOptions={{
           headerShown: false,
@@ -16,5 +18,13 @@ export default function RootLayout() {
         <Stack.Screen name="(tabs)" />
       </Stack>
     </>
+  );
+}
+
+export default function RootLayout() {
+  return (
+    <ThemeProvider>
+      <AppNavigator />
+    </ThemeProvider>
   );
 }
