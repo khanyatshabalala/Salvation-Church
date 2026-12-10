@@ -4,7 +4,7 @@ A mobile application for Salvation Church of the Revival of Faith. The app keeps
 
 ## Project status
 
-The initial Expo application foundation and shared brand theme are in place. Current screens are structural placeholders; authentication, database schema, live church data, messaging, and notification delivery are not implemented yet.
+The Expo application foundation, shared brand theme, first Home dashboard, and notification entry screen are in place. The Home dashboard currently uses static explanatory states; authentication, database schema, live church data, messaging, and notification delivery are not implemented yet.
 
 ## Visual identity
 
