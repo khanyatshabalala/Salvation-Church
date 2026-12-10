@@ -4,7 +4,11 @@ A mobile application for Salvation Church of the Revival of Faith. The app keeps
 
 ## Project status
 
-The initial Expo application foundation is in place. Current screens are structural placeholders; authentication, database schema, live church data, messaging, and notification delivery are not implemented yet.
+The initial Expo application foundation and shared brand theme are in place. Current screens are structural placeholders; authentication, database schema, live church data, messaging, and notification delivery are not implemented yet.
+
+## Visual identity
+
+The default appearance uses the church's logo-inspired palette: green as the primary colour, supported by red, gold, warm cream, and white. Members can optionally enable dark mode in **More → Appearance**. The selected appearance is saved locally on the device; the church's light theme remains the default for new installs.
 
 ## Member navigation baseline
 
@@ -26,7 +30,7 @@ Notifications are accessible from Home and relevant screens. The navigation will
 - Expo Router
 - Supabase Auth + PostgreSQL + Row Level Security
 - Lucide React Native icons
-- Expo SecureStore for session persistence
+- Expo SecureStore for session persistence and local appearance preference
 
 ## Local setup
 

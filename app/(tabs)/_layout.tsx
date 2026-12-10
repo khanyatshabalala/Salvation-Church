@@ -8,7 +8,7 @@ import {
   Users,
 } from "lucide-react-native";
 
-import { colors } from "@/shared/theme/colors";
+import { useAppTheme } from "@/shared/theme/ThemeProvider";
 
 const tabs = [
   { name: "home", title: "Home", Icon: House },
@@ -20,6 +20,8 @@ const tabs = [
 ] as const;
 
 export default function TabLayout() {
+  const { colors } = useAppTheme();
+
   return (
     <Tabs
       screenOptions={{
