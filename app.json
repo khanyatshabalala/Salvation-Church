@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Salvation Church",
+    "slug": "salvation-church",
+    "version": "0.1.0",
+    "scheme": "salvationchurch",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "za.co.salvationchurch.app"
+    },
+    "android": {
+      "package": "za.co.salvationchurch.app"
+    }
+  }
+}

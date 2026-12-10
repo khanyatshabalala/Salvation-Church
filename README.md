@@ -1,23 +1,50 @@
 # Salvation Church App
 
-A mobile application for Salvation Church of the Revival of Faith. The app is intended to keep members informed about church life, central teachings, services, activities, groups, and member communication across branches.
+A mobile application for Salvation Church of the Revival of Faith. The app keeps members informed about church life, central teachings, services, activities, groups, and member communication across branches.
 
-> **Project status:** Foundation and requirements documentation. The runnable mobile application has not yet been scaffolded.
+## Project status
 
-## Product direction
+The initial Expo application foundation is in place. Current screens are structural placeholders; authentication, database schema, live church data, messaging, and notification delivery are not implemented yet.
 
-The application is church-first, not a general-purpose social network. Its core purpose is to help members stay informed, connected, and aligned with the church's activities and teachings.
+## Member navigation baseline
 
-The current proposed member navigation is:
+The provisional six destinations are:
 
-1. **Home** — church-wide updates and a personalised overview.
-2. **The Word** — Today's Word and the sermon archive.
+1. **Home** — church updates and a personalised overview.
+2. **The Word** — Today's Word and sermon archive.
 3. **Calendar** — services, events, outings, and schedule changes.
 4. **Groups** — fellowship groups and approved serving departments.
 5. **Messages** — member-to-member and authorised group conversations.
 6. **More** — secondary features, profile, and settings.
 
-The six-tab layout is provisional and will be evaluated on real devices during implementation. Notifications remain accessible from the Home header and relevant feature screens; they are not currently a dedicated bottom-navigation tab.
+Notifications are accessible from Home and relevant screens. The navigation will be reviewed on actual devices during development.
+
+## Technology
+
+- React Native + Expo SDK 58
+- TypeScript (strict mode)
+- Expo Router
+- Supabase Auth + PostgreSQL + Row Level Security
+- Lucide React Native icons
+- Expo SecureStore for session persistence
+
+## Local setup
+
+Use Node.js 22.13 or newer.
+
+```bash
+npm install
+cp .env.example .env
+npx expo install --fix
+npx expo-doctor
+npm run typecheck
+npm run lint
+npm run start
+```
+
+Add the Supabase project URL and publishable/anon key to `.env`. Never put a service-role key in the mobile app or in an `EXPO_PUBLIC_*` variable.
+
+The first dependency installation must generate `package-lock.json`; commit that lockfile so subsequent installs and CI can use `npm ci`. See [local development setup](docs/DEVELOPMENT.md).
 
 ## Documentation
 
@@ -25,34 +52,12 @@ The six-tab layout is provisional and will be evaluated on real devices during i
 - [Architecture overview](docs/architecture/overview.md)
 - [Security and authorisation](docs/architecture/security-and-authorization.md)
 - [Architecture decision records](docs/decisions/README.md)
-- [Navigation decision](docs/decisions/0002-member-navigation.md)
 - [Contribution guide](CONTRIBUTING.md)
 
-## Proposed technology
+## Security principles
 
-- React Native with Expo
-- TypeScript
-- Expo Router
-- Supabase Auth and PostgreSQL
-- PostgreSQL Row Level Security (RLS)
-- TanStack Query for server state
-- Zustand for local client state
-- React Hook Form and Zod for forms and validation
-- Expo Notifications
-- Lucide React Native for a consistent icon system
-
-Technology choices are documented as decisions and may be revisited with a written rationale.
-
-## Development principles
-
-- Security is enforced by the backend and database, not by hiding UI elements.
-- Use least-privilege access and explicit, scoped permissions.
-- Keep business rules out of screen components.
-- Use feature-based modules and clear boundaries.
-- Version-control database migrations.
+- RLS is the authoritative data-access boundary.
+- Client-side route and menu filtering is not security enforcement.
 - Never commit secrets, service-role keys, real member data, or production exports.
-- Prefer small, reviewable changes with tests and documented decisions.
-
-## Getting started
-
-The setup instructions will be added with the first runnable Expo scaffold. Until then, use the documentation above as the source of truth for the agreed product direction and unresolved decisions.
+- Privileged roles are assigned through trusted administrative workflows, never public signup metadata.
+- Safeguarding and privacy requirements must be implemented before directory and messaging features are enabled.
