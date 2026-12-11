@@ -45,14 +45,14 @@ export default function HomeScreen() {
             <View style={styles.cardIcon}>
               <BookOpen color={colors.primary} size={20} />
             </View>
-            <Text style={styles.cardEyebrow}>TODAY'S WORD</Text>
+            <Text style={styles.cardEyebrow}>TODAY&apos;S WORD</Text>
           </View>
           <Text style={styles.cardTitle}>A message for the church.</Text>
           <Text style={styles.cardDescription}>
             Read the latest message from our central leadership.
           </Text>
           <View style={styles.cardFooter}>
-            <Text style={styles.cardLink}>Read today's message</Text>
+            <Text style={styles.cardLink}>Read today&apos;s message</Text>
             <ChevronRight color={colors.primary} size={18} />
           </View>
         </Pressable>

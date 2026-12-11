@@ -15,7 +15,7 @@ export default function WordScreen() {
         <BookOpen color={colors.primary} size={30} />
         <Text style={styles.title}>The Word</Text>
         <Text style={styles.description}>
-          Today's central message and the sermon archive will live here.
+          Today&apos;s central message and the sermon archive will live here.
         </Text>
       </View>
     </SafeAreaView>
