@@ -36,7 +36,7 @@ export default function WordScreen() {
           >
             <BookOpen color={activeSection === "today" ? colors.primary : colors.muted} size={17} />
             <Text style={[styles.sectionTabText, activeSection === "today" && styles.activeSectionTabText]}>
-              Today's Word
+              Today&apos;s Word
             </Text>
           </Pressable>
           <Pressable
@@ -60,7 +60,7 @@ export default function WordScreen() {
             <Text style={styles.cardEyebrow}>TODAY'S CENTRAL MESSAGE</Text>
             <Text style={styles.emptyTitle}>The message will appear here</Text>
             <Text style={styles.emptyDescription}>
-              When central leadership publishes Today's Word, you will be able
+              When central leadership publishes Today&apos;s Word, you will be able
               to read the message, scripture reference and notes here.
             </Text>
             <View style={styles.infoRow}>
@@ -88,7 +88,7 @@ export default function WordScreen() {
         <View style={styles.note}>
           <Text style={styles.noteTitle}>A note about daily readings</Text>
           <Text style={styles.noteDescription}>
-            Today's Word is the central church message. Daily Bible reading
+            Today&apos;s Word is the central church message. Daily Bible reading
             plans and devotionals are a separate experience.
           </Text>
         </View>
