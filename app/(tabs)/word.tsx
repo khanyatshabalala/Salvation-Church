@@ -57,7 +57,7 @@ export default function WordScreen() {
             <View style={styles.emptyIcon}>
               <BookOpen color={colors.primary} size={27} />
             </View>
-            <Text style={styles.cardEyebrow}>TODAY'S CENTRAL MESSAGE</Text>
+            <Text style={styles.cardEyebrow}>TODAY&apos;S CENTRAL MESSAGE</Text>
             <Text style={styles.emptyTitle}>The message will appear here</Text>
             <Text style={styles.emptyDescription}>
               When central leadership publishes Today&apos;s Word, you will be able
